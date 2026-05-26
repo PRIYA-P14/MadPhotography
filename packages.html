@@ -21,6 +21,7 @@
     <div class="nav-icon">
       <img src="images/Logo.avif" alt="logo" style="height:50px;">
     </div>
+    <div class="hamburger" onclick="toggleMenu()"><i class="fas fa-bars"></i></div>
   </nav>
 
   <!-- SOCIAL SIDEBAR -->
@@ -210,5 +211,10 @@
   <!-- CHAT BUTTON -->
   <div class="chat-btn"><i class="fas fa-comment-dots"></i></div>
 
+  <script>
+    function toggleMenu() {
+      document.querySelector('nav ul').classList.toggle('open');
+    }
+  </script>
 </body>
 </html>

@@ -751,3 +751,173 @@ footer {
   max-width: 900px;
   letter-spacing: 0.3px;
 }
+
+/* ===================== HAMBURGER ===================== */
+.hamburger {
+  display: none;
+  font-size: 24px;
+  cursor: pointer;
+  color: #333;
+}
+
+/* ===================== TABLET (max 1024px) ===================== */
+@media (max-width: 1024px) {
+  nav { padding: 15px 30px; }
+
+  .hero { padding: 40px 60px 20px; }
+  .hero h1 { font-size: 48px; }
+
+  .gallery-intro { padding: 30px 60px; }
+
+  .pkg-three-grid { grid-template-columns: 1fr; padding: 0 30px; }
+  .pkg-card-wrap { padding: 0 30px; }
+  .pkg-contact-section { padding: 40px 60px; }
+
+  .budget-section { padding: 40px 60px 60px; }
+  .budget-main-title { font-size: 36px; }
+  .budget-contact-number { font-size: 40px; }
+  .budget-contact-sub { font-size: 24px; }
+
+  .insta-grid-section { padding: 20px 30px 40px; }
+  .insta-grid { grid-template-columns: repeat(3, 1fr); }
+  .insta-item.tall { grid-row: span 1; }
+  .insta-item.tall img { height: 260px; }
+}
+
+/* ===================== MOBILE (max 768px) ===================== */
+@media (max-width: 768px) {
+
+  /* NAV */
+  nav {
+    padding: 12px 20px;
+    flex-wrap: wrap;
+    position: relative;
+  }
+
+  .nav-icon { display: none; }
+
+  .hamburger { display: block; }
+
+  nav ul {
+    display: none;
+    flex-direction: column;
+    width: 100%;
+    gap: 0;
+    background: white;
+    border-top: 1px solid #eee;
+    margin-top: 10px;
+  }
+
+  nav ul.open { display: flex; }
+
+  nav ul li a {
+    display: block;
+    padding: 12px 20px;
+    border-bottom: 1px solid #f0f0f0;
+    font-size: 14px;
+  }
+
+  nav ul li a.active {
+    border: none;
+    border-bottom: 1px solid #f0f0f0;
+    background: #fdf9d6;
+  }
+
+  /* SOCIAL SIDEBAR */
+  .social-sidebar {
+    left: 6px;
+    gap: 12px;
+  }
+  .social-sidebar a { font-size: 22px; }
+
+  /* HERO */
+  .hero { padding: 30px 20px 20px; }
+  .hero h1 { font-size: 32px; }
+  .hero p { font-size: 14px; }
+  .photographer-circle { width: 200px; height: 200px; }
+  .circle-bg { width: 150px; height: 150px; }
+
+  /* BRAND */
+  .brand-title { font-size: 28px; letter-spacing: 2px; }
+  .brand-sub { font-size: 13px; letter-spacing: 3px; }
+  .scroll-text { font-size: 18px; }
+
+  /* GALLERY INTRO */
+  .gallery-intro {
+    flex-direction: column;
+    gap: 10px;
+    padding: 20px;
+    font-size: 13px;
+  }
+
+  /* GALLERY GRID */
+  .gallery-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .g-item.tall { grid-row: span 1; }
+  .g-item.tall img { height: 200px; }
+  .g-item img { height: 200px; }
+  .g-item.wide { grid-column: span 2; }
+  .g-item.wide img { height: 200px; }
+
+  /* FOOTER */
+  footer { padding: 30px 20px 20px; }
+  .footer-logos { flex-direction: column; gap: 30px; }
+  .footer-brand { font-size: 22px; }
+
+  /* INSTAGRAM PAGE */
+  .insta-hero { min-height: 300px; }
+  .insta-hero-overlay { padding: 30px 20px; width: 92%; }
+  .insta-hero-overlay h1 { font-size: 22px; }
+  .insta-hero-overlay p { font-size: 13px; }
+
+  .insta-stats { gap: 20px; font-size: 13px; }
+  .insta-grid-section { padding: 10px 10px 30px; }
+  .insta-grid { grid-template-columns: repeat(2, 1fr); gap: 4px; }
+  .insta-item.tall { grid-row: span 1; }
+  .insta-item.tall img { height: 200px; }
+  .insta-item img { height: 200px; }
+
+  /* PACKAGES PAGE */
+  .pkg-hero { min-height: 300px; }
+  .pkg-hero-box { padding: 30px 20px; border-radius: 20px; }
+  .pkg-hero-box h1 { font-size: 22px; }
+  .pkg-hero-box p { font-size: 14px; }
+
+  .pkg-photo-banner { width: 95%; }
+  .pkg-photo-banner img { height: 220px; }
+  .pkg-section-title { font-size: 32px; }
+
+  .pkg-card-wrap { padding: 0 15px; }
+  .pkg-card { padding: 20px; }
+  .pkg-features { grid-template-columns: 1fr; }
+  .pkg-price { font-size: 28px; }
+
+  .pkg-three-grid { grid-template-columns: 1fr; padding: 0 15px; gap: 16px; }
+  .pkg-contact-bar { flex-direction: column; align-items: flex-start; }
+  .pkg-booking { text-align: left; }
+
+  .pkg-contact-section { padding: 30px 20px; }
+  .pkg-contact-section h2 { font-size: 22px; }
+  .pkg-contact-links { align-items: flex-start; }
+  .pkg-contact-links a { font-size: 18px; }
+
+  /* BUDGET PAGE */
+  .budget-section { padding: 30px 20px 50px; }
+  .budget-main-title { font-size: 26px; letter-spacing: 1px; }
+  .budget-tagline { font-size: 18px; margin-bottom: 30px; }
+  .budget-contact-number { font-size: 30px; }
+  .budget-contact-sub { font-size: 20px; }
+  .budget-description { font-size: 15px; }
+}
+
+/* ===================== SMALL MOBILE (max 480px) ===================== */
+@media (max-width: 480px) {
+  .hero h1 { font-size: 26px; }
+  .brand-title { font-size: 22px; }
+  .gallery-grid { grid-template-columns: 1fr; }
+  .g-item.wide { grid-column: span 1; }
+  .insta-grid { grid-template-columns: repeat(2, 1fr); }
+  .pkg-section-title { font-size: 26px; }
+  .budget-contact-number { font-size: 26px; }
+}
